@@ -4,7 +4,7 @@
     "role": "Application Developer Intern",
     "org": "Polytron",
     "period": "February 2026 – January 2027",
-    "summary": "Polytron's employees, HR team and service centers rely on internal apps for their daily work. On the application team I build and maintain four of them, from the interface and API down to the SQL database, run them in Docker containers so they're easy to deploy, and add AI features to two of them.",
+    "summary": "On Polytron's application team, I contribute to five projects for employees, HR and service centers, including the Surat Tugas frontend within ESS. My work spans interfaces, APIs, SQL databases, Docker deployments and AI features in two projects.",
     "impact": [
       "The employee self-service app (ESS) I built is now the gateway to 7+ internal apps, used by every Polytron employee.",
       "The queue management system (QMS) I adapted runs at every Polytron service center.",
@@ -40,6 +40,16 @@
           "PWA",
           "Firebase",
           "Redis"
+        ]
+      },
+      {
+        "id": "surat-tugas",
+        "title": "Surat Tugas",
+        "subtitle": "Assignment letter frontend",
+        "image": "surat-tugas-polytron",
+        "description": "Built the frontend for the Surat Tugas page within Polytron ESS, with a searchable assignment-letter list, status filters, and cards showing assignment dates, locations and approval status.",
+        "stack": [
+          "Node.js"
         ]
       },
       {

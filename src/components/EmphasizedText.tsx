@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 // Editorial highlights for portfolio copy. Keep stored content plain text so it
 // stays usable by the manager and assistant; edited copy falls back gracefully.
 const phrases = [
-  "build and maintain four of them",
+  "contribute to five projects",
   "AI features",
   "7+ internal apps",
   "every Polytron employee",
