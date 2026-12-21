@@ -30,6 +30,16 @@
     "image": "java"
   },
   {
+    "id": "golang",
+    "name": "Golang",
+    "group": "Languages & Web Foundations"
+  },
+  {
+    "id": "php",
+    "name": "PHP",
+    "group": "Languages & Web Foundations"
+  },
+  {
     "id": "html-css",
     "name": "HTML/CSS",
     "group": "Languages & Web Foundations",
@@ -60,6 +70,11 @@
   {
     "id": "express",
     "name": "Express.js",
+    "group": "Frameworks & Libraries"
+  },
+  {
+    "id": "gin",
+    "name": "Gin",
     "group": "Frameworks & Libraries"
   },
   {

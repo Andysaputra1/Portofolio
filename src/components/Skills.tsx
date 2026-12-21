@@ -5,7 +5,7 @@ import { reveal } from "../utils/scrollMotion";
 import { usePortfolioData } from "../context/PortfolioDataContext";
 import { skillGroups, type Skill } from "../types/portfolio";
 import type { IconType } from "react-icons";
-import { SiNodedotjs, SiAngular, SiExpress, SiDocker, SiGit, SiOpenai, SiC, SiPython } from "react-icons/si";
+import { SiNodedotjs, SiAngular, SiExpress, SiGin, SiDocker, SiGit, SiOpenai, SiC, SiPython, SiGo, SiPhp } from "react-icons/si";
 import { FaBrain, FaRobot, FaNetworkWired, FaCode, FaCommentDots } from "react-icons/fa";
 
 import reactImg from "../images/logoLanguage/react.webp";
@@ -20,7 +20,24 @@ import tsImg from "../images/logoLanguage/typescript.webp";
 
 const imageMap: Record<string, string> = { react: reactImg, html: htmlImg, css: cssImg, javascript: jsImg, python: pythonImg, c: cImg, java: javaImg, sql: sqlImg, typescript: tsImg };
 
-const iconMap: Record<string, IconType> = { c: SiC, python: SiPython, node: SiNodedotjs, angular: SiAngular, express: SiExpress, docker: SiDocker, git: SiGit, "rest-api": FaCode, llm: FaRobot, openai: SiOpenai, nlp: FaCommentDots, "machine-learning": FaBrain, "deep-learning": FaNetworkWired };
+const iconMap: Record<string, IconType> = {
+  c: SiC,
+  python: SiPython,
+  golang: SiGo,
+  php: SiPhp,
+  node: SiNodedotjs,
+  angular: SiAngular,
+  express: SiExpress,
+  gin: SiGin,
+  docker: SiDocker,
+  git: SiGit,
+  "rest-api": FaCode,
+  llm: FaRobot,
+  openai: SiOpenai,
+  nlp: FaCommentDots,
+  "machine-learning": FaBrain,
+  "deep-learning": FaNetworkWired,
+};
 
 function TechGroup({ title, items, index }: { title: string; items: Skill[]; index: number }) {
   if (!items.length) return null;

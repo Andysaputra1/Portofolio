@@ -351,9 +351,12 @@ html.modal-open, body.modal-open { overflow: hidden !important; overscroll-behav
 /* Symbol icons take their brand color (or, for tools without one, a distinct tint) so the list is never grey. */
 .toolkit-item[data-skill="python"] .toolkit-icon { color: #4b8bbe; }
 .toolkit-item[data-skill="c"] .toolkit-icon { color: #659ad2; }
+.toolkit-item[data-skill="golang"] .toolkit-icon { color: #00add8; }
+.toolkit-item[data-skill="php"] .toolkit-icon { color: #a5ace0; }
 .toolkit-item[data-skill="node"] .toolkit-icon { color: #6cc24a; }
 .toolkit-item[data-skill="angular"] .toolkit-icon { color: #e23237; }
 .toolkit-item[data-skill="express"] .toolkit-icon { color: #b8a5e3; }
+.toolkit-item[data-skill="gin"] .toolkit-icon { color: #38bdf8; }
 .toolkit-item[data-skill="docker"] .toolkit-icon { color: #2496ed; }
 .toolkit-item[data-skill="git"] .toolkit-icon { color: #f05032; }
 .toolkit-item[data-skill="rest-api"] .toolkit-icon { color: #38bdb0; }
